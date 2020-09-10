@@ -1,3 +1,5 @@
+This client is responsible for managing clara jobs including creating, starting, list, and cancelling jobs.
+
 ```python
 >>> from nvidia_clara.jobs_client import JobsClient
 >>> import nvidia_clara.pipeline_types as pipeline_types
