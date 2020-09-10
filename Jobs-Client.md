@@ -1,4 +1,4 @@
-This client is responsible for managing clara jobs including creating, starting, list, and cancelling jobs.
+This client is responsible for managing clara jobs including creating, starting, listing, and cancelling jobs.
 
 ```python
 >>> from nvidia_clara.jobs_client import JobsClient
