@@ -1,5 +1,3 @@
-# Welcome to the clara-platform-python-client wiki!
-
 ## Individual Clients Overview
 * Jobs Client
 * Pipelines Client
