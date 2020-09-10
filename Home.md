@@ -1,4 +1,4 @@
-## Individual Clients Overview
+## Individual Clients Guides
 * [Jobs Client](https://github.com/NVIDIA/clara-platform-python-client/wiki/Jobs-Client)
 * [Pipelines Client](https://github.com/NVIDIA/clara-platform-python-client/wiki/Pipelines-Client)
 * [Payloads Client](https://github.com/NVIDIA/clara-platform-python-client/wiki/Payloads-Client)
