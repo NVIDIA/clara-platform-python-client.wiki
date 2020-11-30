@@ -6,7 +6,7 @@ This client can be utilized to create static payloads. Additionally this client 
 
 # Client Creation with IP and Port of running instance of Clara
 >>> clara_ip_address = "10.0.0.1"
->>> clara_port = "31851"
+>>> clara_port = "30031"
 
 >>> payload_client = PayloadsClient(target=clara_ip_address, port=clara_port)
 
