@@ -2,23 +2,27 @@ This client is utilized for managing clara jobs, which includes creating, starti
 
 ```python
 >>> from nvidia_clara.jobs_client import JobsClient
+>>> import nvidia_clara.job_types as job_types
 >>> import nvidia_clara.pipeline_types as pipeline_types
 
 # Client Creation with IP and Port of running instance of Clara
 >>> clara_ip_address = "10.0.0.1"
->>> clara_port = "31851"
+>>> clara_port = "30031"
 
 >>> jobs_client = JobsClient(target=clara_ip_address, port=clara_port)
 
-# List Current Jobs
->>> job_list = jobs_client.list_jobs()
+# Creates Filter of Healthy Jobs - Additionally could filter by Pipeline Id, State, Completion Time, and Creation Time
+>>> job_filter = job_types.JobFilter(has_job_status=[job_types.JobStatus.Healthy])
+
+# List Current Jobs with Optional Filter
+>>> job_list = jobs_client.list_jobs(job_filter=job_filter)
 [<job_types.JobInfo object at 0x058908E0>, <job_types.JobInfo object at 0x063208E0>]
 
-# Identifier of created pipeline (ex. HQS)
->>> hqs_pipeline_id = "dd05c5b79461402cb0a610d4f0fce36f"
+# Identifier of created pipeline (ex. colon tumor segmentation)
+>>> colon_tumor_pipeline_id = "dd05c5b79461402cb0a610d4f0fce36f"
 
 # Create Job
->>> job_info = jobs_client.create_job(job_name="hqstest",pipeline_id=pipeline_types.PipelineId(hqs_pipeline_id))
+>>> job_info = jobs_client.create_job(job_name="colontumor",pipeline_id=pipeline_types.PipelineId(colon_tumor_pipeline_id))
 <job_types.JobInfo object at 0x05369B78>
 
 >>> job_info.job_id.value
@@ -33,6 +37,10 @@ This client is utilized for managing clara jobs, which includes creating, starti
 
 >>> job_token.job_status
 1
+
+# Gets List of Operators
+>>> job_details.operator_details.keys()
+["colon-tumor-segmentation","dicom-reader","dicom-writer","register-dicom-output","register-volume-images-for-rendering"]
 
 # Get Status of Job from Identifier
 >>> job_details = jobs_client.get_status(job_id=job_token.job_id)
