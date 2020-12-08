@@ -1,4 +1,4 @@
-This is a full example demonstrating running a spleen segmentation pipeline. This includes creating the pipeline, launching the job, uploading the input payload, and downloading the output payload.
+This is a full example demonstrating running a spleen segmentation pipeline. This includes creating the pipeline, launching the job, and interacting with payloads.
 
 ```python
 >>> from nvidia_clara.jobs_client import JobsClient
