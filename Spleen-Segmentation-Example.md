@@ -1,3 +1,5 @@
+This is a full example demonstrating running a spleen segmentation pipeline. This includes creating the pipeline, launching the job, uploading the ipunt payload, and downloading the output payload.
+
 ```python
 >>> from nvidia_clara.jobs_client import JobsClient
 >>> from nvidia_clara.pipelines_client import PipelinesClient
@@ -29,7 +31,7 @@
 # Local path to directory of files to upload to the job's payload on the Server
 >>> input_path = "./app_spleen-input_v1/dcm"
 
-# Go through files in directory and upload to the job using the payload identifier
+# Go through files in directory and upload them as input to the job using the payload identifier
 >>> for file in os.listdir(input_path):
 ...     file_path = input_path + "/" + str(file)
 ...     with open(file_path, 'rb') as fp:
