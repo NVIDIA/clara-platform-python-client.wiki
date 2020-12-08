@@ -4,4 +4,4 @@
 * [Payloads Client](https://github.com/NVIDIA/clara-platform-python-client/wiki/Payloads-Client)
 
 ## Complete Functional Examples:
-* [Spleen Segmentation Pipeline](https://github.com/NVIDIA/clara-platform-python-client/wiki/Spleen-Segmentation-Example---Creating-Pipeline-Job-and-Uploading-Downloading-Payload)
+* [Spleen Segmentation Pipeline](https://github.com/NVIDIA/clara-platform-python-client/wiki/Spleen-Segmentation-Example)
